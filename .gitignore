@@ -1,0 +1,32 @@
+# Application runtime files
+response
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.yaml
+secret.yaml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

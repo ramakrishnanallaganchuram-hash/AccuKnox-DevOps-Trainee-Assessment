@@ -1,0 +1,14 @@
+
+.git
+.gitignore
+README.md
+response
+.github/
+k8s/
+scripts/
+screenshots/
+docs/
+*.log
+.env
+*.key
+*.pem
